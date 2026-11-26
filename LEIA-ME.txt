@@ -1,0 +1,23 @@
+PORTUGUÊS EM CONSTRUÇÃO — APLICATIVO PWA
+
+CONTEÚDO
+- index.html, styles.css, app.js: aplicativo
+- manifest.webmanifest: configuração instalável
+- sw.js: suporte offline e cache
+- icons/: ícones do aplicativo
+
+COMO PUBLICAR
+1. Extraia este ZIP.
+2. Envie todos os arquivos e a pasta icons para um serviço de hospedagem estática com HTTPS.
+   Opções: GitHub Pages, Netlify ou Cloudflare Pages.
+3. Publique a pasta do projeto (aquela que contém index.html).
+4. Abra o endereço HTTPS no Chrome do Android.
+5. No menu do Chrome, escolha "Instalar app" ou "Adicionar à tela inicial".
+
+IMPORTANTE
+- O progresso e as anotações são salvos localmente no navegador/dispositivo.
+- Use "Exportar meu progresso" para baixar um backup JSON.
+- Para restaurar, use "Importar backup".
+- Limpar os dados do navegador pode apagar o progresso local.
+- O projeto não exige conta nem envia seus dados para um servidor.
+- Para instalação PWA, publique em HTTPS; abrir o index.html diretamente como arquivo não habilita instalação nem modo offline.
